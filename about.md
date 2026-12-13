@@ -5,13 +5,14 @@ ryoooooooooooooooooooooo is a linux enthusiast majoring computer science in Japa
 Natural Language
 --------------- 
 * Japanese(native)
-* English(B2) 
-* German(currently learning)
+* English(between B2 and C1 maybe...) 
+* Japanglish
 
 Programming Language
 ---------------
 * Python
-* Java
+* C
+* Rust
 * html / css 
 * js
 
