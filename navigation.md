@@ -1,2 +1,2 @@
-[About](about.md)
+[Profile](about.md)
 
