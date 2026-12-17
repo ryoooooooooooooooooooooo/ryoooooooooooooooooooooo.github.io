@@ -1,3 +1,2 @@
-I used md wiki source code  
+This page is based on md wiki project  
 https://github.com/dynalon/mdwiki/  
-check it out
