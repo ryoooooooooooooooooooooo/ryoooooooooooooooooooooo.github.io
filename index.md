@@ -1,4 +1,4 @@
-bio
+**bio**
 =======
 ryoooooooooooooooooooooo is a linux enthusiast majoring computer science in Japan.
 
