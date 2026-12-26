@@ -1,2 +1,3 @@
 [Profile](about.md) 
-[Blogs](blog.md)
+[Blogs](blog_list.html)
+
